@@ -7,7 +7,7 @@ in two versions:
 - **`faq_chatbot.html`** — a standalone, zero-dependency web UI (pure
   HTML/CSS/JavaScript). Everything runs client-side in the browser, no
   backend or internet connection required (aside from loading Google Fonts).
-- **`notebook/FAQ_Chatbot.ipynb`** — a Python/Jupyter notebook version using
+- **`FAQ_Chatbot.ipynb`** — a Python/Jupyter notebook version using
   **NLTK** for preprocessing (tokenization, stopword removal, lemmatization)
   and **scikit-learn** for TF-IDF + cosine similarity, with an optional
   **Gradio** chat UI.
